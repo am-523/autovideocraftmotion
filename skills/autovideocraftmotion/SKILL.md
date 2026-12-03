@@ -9,9 +9,11 @@ Start from whatever the user provides, including a title by itself. Reply in the
 
 ## 1. Choose the style
 
-- If the user gives a title and no style, read [the style catalog](references/style-catalog.md) and offer up to three matching options. Name one recommendation and explain what each style does for the specific story. Offer **Random** in the same choice. Use this turn for the style choice and any genuinely blocking input.
-- If the user names a style, delegates the decision, or selects Random, proceed immediately. For Random, sample once from the catalog entries that fit the content and supplied constraints. Name the selected style and use it without a second approval.
-- If the supplied reference already establishes the style and the user asks to follow it, use it. Read [reference video analysis](references/reference-video.md) for a video example or an analysis-only request. Use the same brief and timing with an editable FigCraft storyboard only when the user asks for FigCraft.
+Use only entries from the [Lemo Opuscar style catalog](references/style-catalog.md) for named styles, recommendations, and random picks. Give the official style name and link when presenting options or committing to a choice.
+
+- If the user gives a title and no catalog style, offer up to three matching options. Name one recommendation and explain what each style does for the specific story. Offer **Random** in the same choice. Use this turn for the style choice and any genuinely blocking input.
+- If the user names a catalog entry, delegates the decision, or selects Random, proceed immediately. For Random, sample once from the catalog entries that fit the content and supplied constraints. Name the selected style and use it without a second approval.
+- Use descriptions outside the catalog, images, and clips to find the closest catalog options. Carry the reference traits the user wants into the selected catalog treatment. Read [reference video analysis](references/reference-video.md) for a video example or an analysis-only request. Use the same brief and timing with an editable FigCraft storyboard only when the user asks for FigCraft.
 
 ## 2. Deliver the brief and VO script
 

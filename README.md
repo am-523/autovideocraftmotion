@@ -41,7 +41,7 @@ cp -R autovideocraftmotion/skills/autovideocraftmotion .agents/skills/
 
 > `$autovideocraftmotion` Bikin explainer “Kenapa Kita Ga Bisa Bersin Sambil Melek?”
 
-The agent offers style options with a recommendation. Reply with a style name or **Random**. The next handoff includes a brief, a timed scene plan, and an ElevenLabs-ready voice-over script. Generate or record the take, then drag the MP3 or WAV into the same chat. The agent uses that audio to time, build, audit, and render the video.
+The agent offers Lemo Opuscar style options with a recommendation and links to their demos. Reply with a catalog style name or **Random**. Reference images and clips help the agent find matching entries. The next handoff includes a brief, a timed scene plan, and an ElevenLabs-ready voice-over script. Generate or record the take, then drag the MP3 or WAV into the same chat. The agent uses that audio to time, build, audit, and render the video.
 
 You can give the agent a head start:
 
