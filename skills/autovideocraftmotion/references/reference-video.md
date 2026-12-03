@@ -2,7 +2,7 @@
 
 ## Decide the deliverable
 
-If the user asks how a clip was made, analyze it and deliver the breakdown. If they ask for an explainer inspired by the clip, use the breakdown to plan the new scenes and continue in Remotion. For a bare attachment with ambiguous intent, include one question in intake about the desired outcome or which traits to carry over. Inspect accessible footage while waiting. A clip supplied as footage for the edit only can go straight into the production workflow.
+If the user asks how a clip was made, analyze it and deliver the breakdown. If they ask for an explainer inspired by the clip, use the breakdown to plan the new scenes and continue with the selected renderer. For a bare attachment with ambiguous intent, include one question in intake about the desired outcome or which traits to carry over. Inspect accessible footage while waiting. A clip supplied as footage for the edit only can go straight into the production workflow.
 
 Use a readable local attachment or an accessible video URL. If a link is gated or the video cannot be retrieved, request the source file or a usable excerpt while working with any available storyboard, stills, or VO. Keep scratch frames and analysis in the workspace.
 
@@ -36,4 +36,4 @@ Use the selected frames' `pts_time` as candidate boundaries, including time zero
 
 For consequential shots, record the time range, narrative purpose, visible layers or framing, motion and transition, typography or caption treatment, audio cue, and assets needed. Note the observed traits separately from any inference about how the shot was built. For a breakdown-only request, link the shot summary and, when useful, the accompanying report or structured breakdown. If sharing `VIDEO.md`, include the linked report files as a bundle and check that their relative links resolve.
 
-For a new video, translate each relevant technique into a shot for the user's product. Use editable Remotion layers for UI, type, layout motion, and graphic transitions. Use supplied or suitable newly created footage for shots that need it. Preserve the reference traits the user selected, such as cut rhythm or push-ins, while using the new video's brand, story, and assets. Align the new cuts to the user's VO and target runtime. Continue with the [Remotion production guide](production.md).
+For a new video, translate each relevant technique into a shot for the user's product. Use editable composition layers for UI, type, layout motion, and graphic transitions. Use supplied or suitable newly created footage for shots that need it. Preserve the reference traits the user selected, such as cut rhythm or push-ins, while using the new video's brand, story, and assets. Align the new cuts to the user's VO and target runtime. Continue with [HyperFrames production](hyperframes.md) or [Remotion production](production.md), according to the selected renderer.

@@ -4,12 +4,12 @@
 
 <h1 align="center">AutoVideoCraftMotion</h1>
 
-<p align="center"><strong>Turn a reference, storyboard, or voice-over into an editable Remotion explainer.</strong></p>
+<p align="center"><strong>Start with a title. Finish with an editable short explainer.</strong></p>
 
 <p align="center">
   <a href="skills/autovideocraftmotion/SKILL.md"><img src="https://img.shields.io/badge/Agent%20Skill-Codex-121827?style=flat-square" alt="Codex agent skill"></a>
-  <a href="https://www.remotion.dev/"><img src="https://img.shields.io/badge/Render-Remotion-645DFF?style=flat-square" alt="Rendered with Remotion"></a>
-  <a href="https://github.com/JuneYaooo/rea-video"><img src="https://img.shields.io/badge/Shot%20Analysis-rea--video-008575?style=flat-square" alt="Shot analysis with rea-video"></a>
+  <a href="https://github.com/heygen-com/hyperframes"><img src="https://img.shields.io/badge/Render-HyperFrames-645DFF?style=flat-square" alt="Render with HyperFrames"></a>
+  <a href="skills/autovideocraftmotion/references/style-catalog.md"><img src="https://img.shields.io/badge/Style%20Catalog-99%20References-008575?style=flat-square" alt="99 style references"></a>
 </p>
 
 <p align="center">
@@ -29,8 +29,6 @@ npx skills add am-523/autovideocraftmotion --skill autovideocraftmotion -a codex
 <details>
 <summary>Manual install for the current project</summary>
 
-Run from your project directory.
-
 ```bash
 git clone https://github.com/am-523/autovideocraftmotion.git
 mkdir -p .agents/skills
@@ -41,34 +39,29 @@ cp -R autovideocraftmotion/skills/autovideocraftmotion .agents/skills/
 
 ## Try it
 
-Attach the media to your Codex chat or point the agent at its path in your project.
+> `$autovideocraftmotion` Bikin explainer “Kenapa Kita Ga Bisa Bersin Sambil Melek?”
 
-> `$autovideocraftmotion` Use the attached reference video and my voice-over to make a 30-second product explainer. Follow the cut rhythm and UI motion. Ask me about any important choices the files leave open.
+The agent offers style options with a recommendation. Reply with a style name or **Random**. The next handoff includes a brief, a timed scene plan, and an ElevenLabs-ready voice-over script. Generate or record the take, then drag the MP3 or WAV into the same chat. The agent uses that audio to time, build, audit, and render the video.
 
-For analysis only:
+You can give the agent a head start:
 
-> `$autovideocraftmotion` Break down this video shot by shot. Give me timecodes, transitions, motion notes, and audio cues.
+> `$autovideocraftmotion` Make a 30-second science explainer about why the sky is blue. Pick a suitable style at random. Give me the brief and VO script first.
 
 ## How it works
 
-| You provide | The agent starts with |
+| Stage | Output |
 | --- | --- |
-| Example video | A shot-by-shot breakdown of cuts, motion, text, and audio cues |
-| Reference image | Visual direction and an original shot sequence |
-| Storyboard or script | Scene timing, on-screen copy, transitions, and asset needs |
-| Voice-over | Spoken beats, pauses, and edit points |
-| Multiple inputs | One scene plan aligned to the actual narration |
+| **Choose a style** | Up to three options from the catalog, one recommendation, or a random fit |
+| **Write the brief and VO** | Story beats, timecoded shots, on-screen copy, audio cues, and a tagged script |
+| **Receive the recorded take** | Actual VO timing for the cuts, captions, and audio mix |
+| **Produce and verify** | Editable HyperFrames project and render-ready media, plus the verified MP4 |
 
-The agent asks up to three focused questions when key decisions are missing, such as runtime, aspect ratio, or which traits to carry over. For full production, it animates editable layers in Remotion, mixes narration, music, and effects, then verifies the MP4. You can also request a timecoded storyboard, an animatic, or a reference breakdown on its own.
+The default is a **30-second vertical short**. Use it for science and knowledge explainers, mysteries, or product videos. A supplied VO can go straight into timing. A video reference can be analyzed shot by shot with [rea-video](https://github.com/JuneYaooo/rea-video). Ask for FigCraft when you want an editable visual storyboard. Remotion remains supported for existing projects and by request.
 
-## Tooling
-
-- **Production** uses a Remotion project with Node.js and its renderer.
-- **Reference video analysis** uses [rea-video](https://github.com/JuneYaooo/rea-video), which requires Python 3.10+ and FFmpeg and produces a structured `VIDEO.md` breakdown. The skill can use local FFmpeg inspection as a fallback.
-- **Handoff** includes the verified MP4 and editable source when you request a finished video.
+The [style catalog](skills/autovideocraftmotion/references/style-catalog.md) links to the 99 Lemo Opuscar references across 15 categories. [Lemo Opuscar by Lemomo (LemoLab)](https://github.com/lemomo-ai/lemo-opuscar)
 
 <p align="center">
   <a href="skills/autovideocraftmotion/SKILL.md">Read the skill</a> ·
-  <a href="skills/autovideocraftmotion/references/reference-video.md">Reference video guide</a> ·
-  <a href="skills/autovideocraftmotion/references/production.md">Production guide</a>
+  <a href="skills/autovideocraftmotion/references/hyperframes.md">HyperFrames production</a> ·
+  <a href="skills/autovideocraftmotion/references/reference-video.md">Reference video analysis</a>
 </p>
