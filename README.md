@@ -56,7 +56,13 @@ You can give the agent a head start:
 | **Receive the recorded take** | Actual VO timing for the cuts, captions, and audio mix |
 | **Produce and verify** | Editable HyperFrames project and render-ready media, plus the verified MP4 |
 
-The default is a **30-second vertical short**. Use it for science and knowledge explainers, mysteries, or product videos. A supplied VO can go straight into timing. A video reference can be analyzed shot by shot with [rea-video](https://github.com/JuneYaooo/rea-video). Ask for FigCraft when you want an editable visual storyboard. Remotion remains supported for existing projects and by request.
+The default is a **30-second vertical short**. Use it for science and knowledge explainers, mysteries, or product videos. A supplied VO can go straight into timing. Attach a video reference for a shot-by-shot [rea-video](https://github.com/JuneYaooo/rea-video) breakdown and a match to the closest Lemo Opuscar styles. Ask for FigCraft when you want an editable visual storyboard. Remotion remains supported for existing projects and by request.
+
+## Reference video workflow
+
+> `$autovideocraftmotion` Bedah video yang gue lampirin, kasih style Lemo Opuscar yang paling dekat, terus adaptasi pacing-nya buat explainer gue.
+
+Use [HyperFrames Reverse Any Video](https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video) when you ask for an editable rebuild of the source video. Native Reverse requires HyperFrames Pro. The skill also supports local breakdown and manual reconstruction in HyperFrames.
 
 The [style catalog](skills/autovideocraftmotion/references/style-catalog.md) links to the 99 Lemo Opuscar references across 15 categories. [Lemo Opuscar by Lemomo (LemoLab)](https://github.com/lemomo-ai/lemo-opuscar)
 

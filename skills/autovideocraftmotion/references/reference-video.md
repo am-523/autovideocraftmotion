@@ -2,7 +2,10 @@
 
 ## Decide the deliverable
 
-If the user asks how a clip was made, analyze it and deliver the breakdown. If they ask for an explainer inspired by the clip, use the breakdown to plan the new scenes and continue with the selected renderer. For a bare attachment with ambiguous intent, include one question in intake about the desired outcome or which traits to carry over. Inspect accessible footage while waiting. A clip supplied as footage for the edit only can go straight into the production workflow.
+- **Breakdown or style identification** — Inspect the video before answering. Use rea-video to break down its shots and, when asked about style, identify the closest Lemo Opuscar entries. Deliver the requested analysis without starting production.
+- **New video inspired by the reference** — Start with the breakdown and catalog match, then return to the brief and VO flow for the new topic. Carry over the requested visual or editorial traits using the new video's story and assets.
+- **Direct rebuild of the reference** — Use the HyperFrames Reverse route below when the user explicitly asks for an editable remake of the source. A chosen catalog style applies when the user requests a restyle.
+- **Bare attachment** — Start with accessible footage. Report the strongest catalog match and ask one question about the desired outcome if necessary. A clip supplied as footage for the edit only can go straight into production.
 
 Use a readable local attachment or an accessible video URL. If a link is gated or the video cannot be retrieved, request the source file or a usable excerpt while working with any available storyboard, stills, or VO. Keep scratch frames and analysis in the workspace.
 
@@ -21,6 +24,16 @@ rea-video summary "work/reference-breakdown/breakdown.json"
 The project documents platform-specific installation and optional OCR and speech recognition in its [setup guide](https://github.com/JuneYaooo/rea-video/blob/main/skills/rea-video/references/setup.md). The base install is enough for shot analysis. Add OCR only when useful, or read visible text from frames. Stem separation can download models on first use. Use `--no-stems` when audio separation is unnecessary or downloads are unavailable. Use `--no-vlm` for local analysis, including when upstream preferences already enable external analysis. Sending clips to an external vision provider requires the user's authorization for that service.
 
 Open `VIDEO.md` first and follow its links to the timeline and relevant shot notes. Check the clips or keyframes around important and low-confidence cuts. When image inspection is available, use upstream's `review` and `apply-review` workflow to put supported corrections in the report before sharing it. Check audio where available. Treat production-method labels and audio-source guesses as inferences, and say what evidence supports them. Leave undecidable items open. For languages the CLI does not support, write the user-facing breakdown in the user's language.
+
+## Match the video to Lemo Opuscar
+
+Use the [style catalog](style-catalog.md). Compare the reference's dominant visual construction, framing, typography, editing rhythm, and motion with plausible catalog entries. Name the closest match and up to two alternatives with official demo links. Give one or two concrete observations with timecodes. If the video mixes treatments, name the dominant style and identify where another treatment appears. The result is a similarity judgment. Confirm original provenance only with direct evidence.
+
+## Rebuild in HyperFrames
+
+For a direct remake, consult HyperFrames' [Reverse Any Video skill](https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video). Its native `hyperframes reverse start` workflow requires HyperFrames Pro. Check availability before relying on it. Work from footage the user is authorized to reuse. Use the source shape, timing, and allowed audio as the baseline for a rebuild, and compare rendered frames and cuts to the source. Use the user's new VO and brief when they request an adaptation.
+
+If the native Reverse feature is unavailable, use the rea-video or FFmpeg breakdown to rebuild supported scenes as regular editable HyperFrames compositions. Label approximations, and state which shots need footage or assets if a complete rebuild is blocked. Do not describe a manual reconstruction as native Reverse output.
 
 ## Fallback with FFmpeg
 

@@ -1,6 +1,6 @@
 ---
 name: autovideocraftmotion
-description: Create voice-over-led short explainers about science, mysteries, knowledge, apps, and products from a title, reference, storyboard, or recorded voice-over. Recommend or randomly choose a Lemo Opuscar style, write a timed brief and ElevenLabs-ready script, then build and verify an editable HyperFrames project and MP4 after the voice-over arrives.
+description: Create voice-over-led short explainers about science, mysteries, knowledge, apps, and products from a title, reference, storyboard, or recorded voice-over. Analyze reference videos shot by shot, match them to Lemo Opuscar styles, or route requested remakes to HyperFrames Reverse. Recommend or randomly choose a catalog style, write a timed brief and ElevenLabs-ready script, then build and verify an editable HyperFrames project and MP4 after the voice-over arrives.
 ---
 
 # AutoVideoCraftMotion
@@ -13,7 +13,7 @@ Use only entries from the [Lemo Opuscar style catalog](references/style-catalog.
 
 - If the user gives a title and no catalog style, offer up to three matching options. Name one recommendation and explain what each style does for the specific story. Offer **Random** in the same choice. Use this turn for the style choice and any genuinely blocking input.
 - If the user names a catalog entry, delegates the decision, or selects Random, proceed immediately. For Random, sample once from the catalog entries that fit the content and supplied constraints. Name the selected style and use it without a second approval.
-- Use descriptions outside the catalog, images, and clips to find the closest catalog options. Carry the reference traits the user wants into the selected catalog treatment. Read [reference video analysis](references/reference-video.md) for a video example or an analysis-only request. Use the same brief and timing with an editable FigCraft storyboard only when the user asks for FigCraft.
+- For a video example, read [the reference video workflow](references/reference-video.md) and inspect the footage before recommending a style. Route a request for analysis or a direct remake there immediately. For a new video based on an example, offer the closest catalog styles and explain which observed traits match. Use an editable FigCraft storyboard only when the user requests FigCraft.
 
 ## 2. Deliver the brief and VO script
 
