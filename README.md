@@ -4,12 +4,17 @@
 
 <h1 align="center">AutoVideoCraftMotion</h1>
 
-<p align="center"><strong>Start with a title. Finish with an editable short explainer.</strong></p>
+<p align="center"><strong>From a title to a voice-over-led video explainer.</strong></p>
+
+<p align="center">
+  Pick a Lemo Opuscar style, write the brief and ElevenLabs-ready script, then edit to the recorded take in HyperFrames. Start from a title or bring a video reference for shot-by-shot analysis with rea-video.
+</p>
 
 <p align="center">
   <a href="skills/autovideocraftmotion/SKILL.md"><img src="https://img.shields.io/badge/Agent%20Skill-Codex-121827?style=flat-square" alt="Codex agent skill"></a>
   <a href="https://github.com/heygen-com/hyperframes"><img src="https://img.shields.io/badge/Render-HyperFrames-645DFF?style=flat-square" alt="Render with HyperFrames"></a>
   <a href="skills/autovideocraftmotion/references/style-catalog.md"><img src="https://img.shields.io/badge/Style%20Catalog-99%20References-008575?style=flat-square" alt="99 style references"></a>
+  <a href="skills/autovideocraftmotion/references/reference-video.md"><img src="https://img.shields.io/badge/Shot%20Analysis-rea--video-364563?style=flat-square" alt="Shot analysis with rea-video"></a>
 </p>
 
 <p align="center">

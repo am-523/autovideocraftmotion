@@ -1,6 +1,6 @@
 ---
 name: autovideocraftmotion
-description: Create voice-over-led short explainers about science, mysteries, knowledge, apps, and products from a title, reference, storyboard, or recorded voice-over. Analyze reference videos shot by shot, match them to Lemo Opuscar styles, or route requested remakes to HyperFrames Reverse. Recommend or randomly choose a catalog style, write a timed brief and ElevenLabs-ready script, then build and verify an editable HyperFrames project and MP4 after the voice-over arrives.
+description: Create voice-over-first vertical explainers for science, mysteries, knowledge, and products. Start from a title or analyze a video reference with rea-video, choose from 99 Lemo Opuscar styles, and write a timed brief and ElevenLabs-ready script. After the recorded VO arrives, build, audit, and render an editable HyperFrames project and MP4. Also supports HyperFrames Reverse remakes.
 ---
 
 # AutoVideoCraftMotion
